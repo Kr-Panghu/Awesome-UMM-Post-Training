@@ -4,6 +4,8 @@ This is a repository for organizing papers, codes and other resources related to
 
 ### Papers
 
++ [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) (Oct. 2026, arXiv) [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.32177) [![Star](https://img.shields.io/github/stars/neuroailab/psi-0.6.svg?style=social&label=Star)](https://github.com/neuroailab/psi-0.6)
+
 + [Architecture Decoupling Is Not All You Need For Unified Multimodal Model](https://arxiv.org/abs/2511.22663) (Nov. 2025, arXiv) [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2511.22663) [![Star](https://img.shields.io/github/stars/zhengdian1/AIA.svg?style=social&label=Star)](https://github.com/zhengdian1/AIA) 
 
 
